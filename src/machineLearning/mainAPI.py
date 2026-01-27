@@ -64,6 +64,15 @@ def preprocess(text: str):
     text = re.sub(r"[^a-z\s]", "", text)
     return text
 
+@app.get("/")
+def root():
+    return {
+        "status": "ML Emotion API is running",
+        "available_endpoints": [
+            { "POST": "/predict_emotions", "description": "Predicts emotion from text" }
+        ]
+    }
+
 @app.post("/predict_emotions")
 def predictEmotions(userInput: UserInput):
     text = preprocess(userInput.text.strip())
