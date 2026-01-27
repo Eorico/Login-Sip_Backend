@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "type": "commonjs",
   "scripts": {
-    "dev": "ts-node server.ts",
-    "build": "tsc && cp -r src/data dist/data",
-    "start": "node dist/server/server.js"
+    "dev": "node init && ts-node server.ts",
+    "build": "node init && tsc && cp -r src/data dist/data",
+    "start": "node init && node dist/server/server.js"
   },
   "dependencies": {
     "@openrouter/sdk": "^0.3.12",

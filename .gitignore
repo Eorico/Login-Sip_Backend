@@ -1,2 +1,4 @@
 src/middleware/.env
 src/utils/generate.API.key.ts
+config.bat
+node_modules
