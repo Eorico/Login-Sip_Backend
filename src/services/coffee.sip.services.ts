@@ -1,5 +1,5 @@
 import { GeminiAIService } from "./gemini.services";
-import { CoffeeData, ConversationHistory, Recommendation } from "../../interfaces/interfaces";
+import { CoffeeData, ConversationHistory, Recommendation } from "../interfaces/interfaces";
 import axios from "axios";
 
 // ---- Coffee AI Service ----
